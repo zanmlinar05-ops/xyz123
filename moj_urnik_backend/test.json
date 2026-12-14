@@ -1,0 +1,632 @@
+{
+  "vir": "https://urnik.fri.uni-lj.si/timetable/fri-2026_2027-zimski/",
+  "pridobljeno_utc": "2026-12-14T18:53:51.649760+00:00",
+  "nepopolno": true,
+  "napake": [],
+  "predmeti": [
+    {
+      "sifra": "63279",
+      "naziv": "Algoritmi in podatkovne strukture 1 63279",
+      "url": "https://urnik.fri.uni-lj.si/timetable/fri-2026_2027-zimski/allocations?subject=63279"
+    },
+    {
+      "sifra": "63711",
+      "naziv": "Algoritmi in podatkovne strukture 1 63711",
+      "url": "https://urnik.fri.uni-lj.si/timetable/fri-2026_2027-zimski/allocations?subject=63711"
+    },
+    {
+      "sifra": "63575",
+      "naziv": "Arhitekture informacijskih sistemov za digitalno transformacijo 63575",
+      "url": "https://urnik.fri.uni-lj.si/timetable/fri-2026_2027-zimski/allocations?subject=63575"
+    }
+  ],
+  "termini": [
+    {
+      "fri_allocation_id": "201396",
+      "predmet_sifra": "63279",
+      "predmet_naziv": "Algoritmi in podatkovne strukture 1 63279",
+      "fri_activity_id": null,
+      "tip": "P",
+      "dan": "FRI",
+      "zacetek": "11:00",
+      "konec": "14:00",
+      "trajanje_ur": 3,
+      "ucilnica": "P01",
+      "fri_ucilnica_id": "142",
+      "izvajalci": [
+        {
+          "fri_teacher_id": "348",
+          "ime": "Tomaž Hočevar"
+        }
+      ],
+      "zasedenost": null,
+      "kapaciteta": 300,
+      "skupine": [
+        {
+          "fri_group_id": "64537",
+          "naziv": "2_BUN-RI"
+        },
+        {
+          "fri_group_id": "64538",
+          "naziv": "2_BUN-RM"
+        },
+        {
+          "fri_group_id": "64633",
+          "naziv": "63279_PAD"
+        }
+      ]
+    },
+    {
+      "fri_allocation_id": "201821",
+      "predmet_sifra": "63575",
+      "predmet_naziv": "Arhitekture informacijskih sistemov za digitalno transformacijo 63575",
+      "fri_activity_id": null,
+      "tip": "LV",
+      "dan": "FRI",
+      "zacetek": "17:00",
+      "konec": "19:00",
+      "trajanje_ur": 2,
+      "ucilnica": "PR12",
+      "fri_ucilnica_id": "128",
+      "izvajalci": [
+        {
+          "fri_teacher_id": "538",
+          "ime": "rezervirano rezervirano"
+        }
+      ],
+      "zasedenost": null,
+      "kapaciteta": 18,
+      "skupine": [
+        {
+          "fri_group_id": "67854",
+          "naziv": "1_BMA-RI-RI_(63575)_LV_63575_BAL_51876_P64591"
+        },
+        {
+          "fri_group_id": "67855",
+          "naziv": "2_BMA-RI-RI_(63575)_LV_63575_BAL_51876_P64592"
+        }
+      ]
+    },
+    {
+      "fri_allocation_id": "201420",
+      "predmet_sifra": "63711",
+      "predmet_naziv": "Algoritmi in podatkovne strukture 1 63711",
+      "fri_activity_id": null,
+      "tip": "LV",
+      "dan": "MON",
+      "zacetek": "10:00",
+      "konec": "12:00",
+      "trajanje_ur": 2,
+      "ucilnica": "PR12",
+      "fri_ucilnica_id": "128",
+      "izvajalci": [
+        {
+          "fri_teacher_id": "114",
+          "ime": "Igor Rožanc"
+        }
+      ],
+      "zasedenost": null,
+      "kapaciteta": 18,
+      "skupine": [
+        {
+          "fri_group_id": "67912",
+          "naziv": "2_BVS-RI_LV_63711_BAL_51360_P64543"
+        }
+      ]
+    },
+    {
+      "fri_allocation_id": "201400",
+      "predmet_sifra": "63279",
+      "predmet_naziv": "Algoritmi in podatkovne strukture 1 63279",
+      "fri_activity_id": null,
+      "tip": "LV",
+      "dan": "MON",
+      "zacetek": "11:00",
+      "konec": "13:00",
+      "trajanje_ur": 2,
+      "ucilnica": "PR06",
+      "fri_ucilnica_id": "121",
+      "izvajalci": [
+        {
+          "fri_teacher_id": "654",
+          "ime": "Maj Zirkelbach"
+        }
+      ],
+      "zasedenost": null,
+      "kapaciteta": 18,
+      "skupine": [
+        {
+          "fri_group_id": "67026",
+          "naziv": "2_BUN-RI_LV_63279_BAL_51340_P64537"
+        }
+      ]
+    },
+    {
+      "fri_allocation_id": "201419",
+      "predmet_sifra": "63711",
+      "predmet_naziv": "Algoritmi in podatkovne strukture 1 63711",
+      "fri_activity_id": null,
+      "tip": "LV",
+      "dan": "MON",
+      "zacetek": "12:00",
+      "konec": "14:00",
+      "trajanje_ur": 2,
+      "ucilnica": "PR12",
+      "fri_ucilnica_id": "128",
+      "izvajalci": [
+        {
+          "fri_teacher_id": "114",
+          "ime": "Igor Rožanc"
+        }
+      ],
+      "zasedenost": null,
+      "kapaciteta": 18,
+      "skupine": [
+        {
+          "fri_group_id": "67911",
+          "naziv": "2_BVS-RI_LV_63711_BAL_51359_P64543"
+        }
+      ]
+    },
+    {
+      "fri_allocation_id": "201404",
+      "predmet_sifra": "63279",
+      "predmet_naziv": "Algoritmi in podatkovne strukture 1 63279",
+      "fri_activity_id": null,
+      "tip": "LV",
+      "dan": "MON",
+      "zacetek": "14:00",
+      "konec": "16:00",
+      "trajanje_ur": 2,
+      "ucilnica": "PR09",
+      "fri_ucilnica_id": "131",
+      "izvajalci": [
+        {
+          "fri_teacher_id": "654",
+          "ime": "Maj Zirkelbach"
+        }
+      ],
+      "zasedenost": null,
+      "kapaciteta": 30,
+      "skupine": [
+        {
+          "fri_group_id": "67030",
+          "naziv": "2_BUN-RI_LV_63279_BAL_51344_P64537"
+        }
+      ]
+    },
+    {
+      "fri_allocation_id": "201820",
+      "predmet_sifra": "63575",
+      "predmet_naziv": "Arhitekture informacijskih sistemov za digitalno transformacijo 63575",
+      "fri_activity_id": null,
+      "tip": "LV",
+      "dan": "MON",
+      "zacetek": "14:00",
+      "konec": "16:00",
+      "trajanje_ur": 2,
+      "ucilnica": "PR06",
+      "fri_ucilnica_id": "121",
+      "izvajalci": [
+        {
+          "fri_teacher_id": "235",
+          "ime": "Matjaž Jurič"
+        }
+      ],
+      "zasedenost": null,
+      "kapaciteta": 18,
+      "skupine": [
+        {
+          "fri_group_id": "67853",
+          "naziv": "2_BMA-RI-RI_(63575)_LV_63575_BAL_51875_P64592"
+        },
+        {
+          "fri_group_id": "67852",
+          "naziv": "1_BMA-RI-RI_(63575)_LV_63575_BAL_51875_P64591"
+        }
+      ]
+    },
+    {
+      "fri_allocation_id": "201401",
+      "predmet_sifra": "63279",
+      "predmet_naziv": "Algoritmi in podatkovne strukture 1 63279",
+      "fri_activity_id": null,
+      "tip": "LV",
+      "dan": "MON",
+      "zacetek": "16:00",
+      "konec": "18:00",
+      "trajanje_ur": 2,
+      "ucilnica": "PR09",
+      "fri_ucilnica_id": "131",
+      "izvajalci": [
+        {
+          "fri_teacher_id": "654",
+          "ime": "Maj Zirkelbach"
+        }
+      ],
+      "zasedenost": null,
+      "kapaciteta": 30,
+      "skupine": [
+        {
+          "fri_group_id": "67027",
+          "naziv": "2_BUN-RI_LV_63279_BAL_51341_P64537"
+        }
+      ]
+    },
+    {
+      "fri_allocation_id": "201415",
+      "predmet_sifra": "63711",
+      "predmet_naziv": "Algoritmi in podatkovne strukture 1 63711",
+      "fri_activity_id": null,
+      "tip": "LV",
+      "dan": "THU",
+      "zacetek": "08:00",
+      "konec": "10:00",
+      "trajanje_ur": 2,
+      "ucilnica": "PR10",
+      "fri_ucilnica_id": "130",
+      "izvajalci": [
+        {
+          "fri_teacher_id": "114",
+          "ime": "Igor Rožanc"
+        }
+      ],
+      "zasedenost": null,
+      "kapaciteta": 18,
+      "skupine": [
+        {
+          "fri_group_id": "67908",
+          "naziv": "2_BVS-RI_LV_63711_BAL_51355_P64543"
+        }
+      ]
+    },
+    {
+      "fri_allocation_id": "201411",
+      "predmet_sifra": "63711",
+      "predmet_naziv": "Algoritmi in podatkovne strukture 1 63711",
+      "fri_activity_id": null,
+      "tip": "LV",
+      "dan": "THU",
+      "zacetek": "10:00",
+      "konec": "12:00",
+      "trajanje_ur": 2,
+      "ucilnica": "PR07",
+      "fri_ucilnica_id": "133",
+      "izvajalci": [
+        {
+          "fri_teacher_id": "114",
+          "ime": "Igor Rožanc"
+        }
+      ],
+      "zasedenost": null,
+      "kapaciteta": 18,
+      "skupine": [
+        {
+          "fri_group_id": "67905",
+          "naziv": "2_BVS-RI_LV_63711_BAL_51351_P64543"
+        }
+      ]
+    },
+    {
+      "fri_allocation_id": "201412",
+      "predmet_sifra": "63711",
+      "predmet_naziv": "Algoritmi in podatkovne strukture 1 63711",
+      "fri_activity_id": null,
+      "tip": "LV",
+      "dan": "THU",
+      "zacetek": "12:00",
+      "konec": "14:00",
+      "trajanje_ur": 2,
+      "ucilnica": "PR07",
+      "fri_ucilnica_id": "133",
+      "izvajalci": [
+        {
+          "fri_teacher_id": "114",
+          "ime": "Igor Rožanc"
+        }
+      ],
+      "zasedenost": null,
+      "kapaciteta": 18,
+      "skupine": [
+        {
+          "fri_group_id": "67906",
+          "naziv": "2_BVS-RI_LV_63711_BAL_51352_P64543"
+        }
+      ]
+    },
+    {
+      "fri_allocation_id": "201413",
+      "predmet_sifra": "63711",
+      "predmet_naziv": "Algoritmi in podatkovne strukture 1 63711",
+      "fri_activity_id": null,
+      "tip": "LV",
+      "dan": "THU",
+      "zacetek": "14:00",
+      "konec": "16:00",
+      "trajanje_ur": 2,
+      "ucilnica": "PR10",
+      "fri_ucilnica_id": "130",
+      "izvajalci": [
+        {
+          "fri_teacher_id": "114",
+          "ime": "Igor Rožanc"
+        }
+      ],
+      "zasedenost": null,
+      "kapaciteta": 18,
+      "skupine": [
+        {
+          "fri_group_id": "67907",
+          "naziv": "2_BVS-RI_LV_63711_BAL_51353_P64543"
+        }
+      ]
+    },
+    {
+      "fri_allocation_id": "201410",
+      "predmet_sifra": "63711",
+      "predmet_naziv": "Algoritmi in podatkovne strukture 1 63711",
+      "fri_activity_id": null,
+      "tip": "P",
+      "dan": "TUE",
+      "zacetek": "11:00",
+      "konec": "14:00",
+      "trajanje_ur": 3,
+      "ucilnica": "P01",
+      "fri_ucilnica_id": "142",
+      "izvajalci": [
+        {
+          "fri_teacher_id": "147",
+          "ime": "Jurij Mihelič"
+        }
+      ],
+      "zasedenost": null,
+      "kapaciteta": 300,
+      "skupine": [
+        {
+          "fri_group_id": "64543",
+          "naziv": "2_BVS-RI"
+        },
+        {
+          "fri_group_id": "64607",
+          "naziv": "63711_PAD"
+        }
+      ]
+    },
+    {
+      "fri_allocation_id": "201399",
+      "predmet_sifra": "63279",
+      "predmet_naziv": "Algoritmi in podatkovne strukture 1 63279",
+      "fri_activity_id": null,
+      "tip": "LV",
+      "dan": "TUE",
+      "zacetek": "17:00",
+      "konec": "19:00",
+      "trajanje_ur": 2,
+      "ucilnica": "PR07",
+      "fri_ucilnica_id": "133",
+      "izvajalci": [
+        {
+          "fri_teacher_id": "581",
+          "ime": "Bojan Žunkovič"
+        }
+      ],
+      "zasedenost": null,
+      "kapaciteta": 18,
+      "skupine": [
+        {
+          "fri_group_id": "67025",
+          "naziv": "2_BUN-RI_LV_63279_BAL_51339_P64537"
+        }
+      ]
+    },
+    {
+      "fri_allocation_id": "201403",
+      "predmet_sifra": "63279",
+      "predmet_naziv": "Algoritmi in podatkovne strukture 1 63279",
+      "fri_activity_id": null,
+      "tip": "LV",
+      "dan": "TUE",
+      "zacetek": "19:00",
+      "konec": "21:00",
+      "trajanje_ur": 2,
+      "ucilnica": "PR07",
+      "fri_ucilnica_id": "133",
+      "izvajalci": [
+        {
+          "fri_teacher_id": "581",
+          "ime": "Bojan Žunkovič"
+        }
+      ],
+      "zasedenost": null,
+      "kapaciteta": 18,
+      "skupine": [
+        {
+          "fri_group_id": "67029",
+          "naziv": "2_BUN-RI_LV_63279_BAL_51343_P64537"
+        }
+      ]
+    },
+    {
+      "fri_allocation_id": "201822",
+      "predmet_sifra": "63575",
+      "predmet_naziv": "Arhitekture informacijskih sistemov za digitalno transformacijo 63575",
+      "fri_activity_id": null,
+      "tip": "LV",
+      "dan": "WED",
+      "zacetek": "09:00",
+      "konec": "11:00",
+      "trajanje_ur": 2,
+      "ucilnica": "PR17",
+      "fri_ucilnica_id": "123",
+      "izvajalci": [
+        {
+          "fri_teacher_id": "538",
+          "ime": "rezervirano rezervirano"
+        }
+      ],
+      "zasedenost": null,
+      "kapaciteta": 18,
+      "skupine": [
+        {
+          "fri_group_id": "67856",
+          "naziv": "1_BMA-RI-RI_(63575)_LV_63575_BAL_51877_P64591"
+        },
+        {
+          "fri_group_id": "67857",
+          "naziv": "2_BMA-RI-RI_(63575)_LV_63575_BAL_51877_P64592"
+        }
+      ]
+    },
+    {
+      "fri_allocation_id": "201417",
+      "predmet_sifra": "63711",
+      "predmet_naziv": "Algoritmi in podatkovne strukture 1 63711",
+      "fri_activity_id": null,
+      "tip": "LV",
+      "dan": "WED",
+      "zacetek": "11:00",
+      "konec": "13:00",
+      "trajanje_ur": 2,
+      "ucilnica": "PR07",
+      "fri_ucilnica_id": "133",
+      "izvajalci": [
+        {
+          "fri_teacher_id": "114",
+          "ime": "Igor Rožanc"
+        }
+      ],
+      "zasedenost": null,
+      "kapaciteta": 18,
+      "skupine": [
+        {
+          "fri_group_id": "67909",
+          "naziv": "2_BVS-RI_LV_63711_BAL_51357_P64543"
+        }
+      ]
+    },
+    {
+      "fri_allocation_id": "201421",
+      "predmet_sifra": "63575",
+      "predmet_naziv": "Arhitekture informacijskih sistemov za digitalno transformacijo 63575",
+      "fri_activity_id": null,
+      "tip": "P",
+      "dan": "WED",
+      "zacetek": "11:00",
+      "konec": "14:00",
+      "trajanje_ur": 3,
+      "ucilnica": "P03",
+      "fri_ucilnica_id": "139",
+      "izvajalci": [
+        {
+          "fri_teacher_id": "235",
+          "ime": "Matjaž Jurič"
+        }
+      ],
+      "zasedenost": null,
+      "kapaciteta": 60,
+      "skupine": [
+        {
+          "fri_group_id": "64591",
+          "naziv": "1_BMA-RI-RI_(63575)"
+        },
+        {
+          "fri_group_id": "64592",
+          "naziv": "2_BMA-RI-RI_(63575)"
+        },
+        {
+          "fri_group_id": "64593",
+          "naziv": "63575_PAD"
+        }
+      ]
+    },
+    {
+      "fri_allocation_id": "201406",
+      "predmet_sifra": "63279",
+      "predmet_naziv": "Algoritmi in podatkovne strukture 1 63279",
+      "fri_activity_id": null,
+      "tip": "LV",
+      "dan": "WED",
+      "zacetek": "13:00",
+      "konec": "15:00",
+      "trajanje_ur": 2,
+      "ucilnica": "PR05",
+      "fri_ucilnica_id": "122",
+      "izvajalci": [
+        {
+          "fri_teacher_id": "581",
+          "ime": "Bojan Žunkovič"
+        }
+      ],
+      "zasedenost": null,
+      "kapaciteta": 30,
+      "skupine": [
+        {
+          "fri_group_id": "67747",
+          "naziv": "2_BUN-RI_LV_63279_BAL_51346_P64537"
+        },
+        {
+          "fri_group_id": "67032",
+          "naziv": "2_BUN-RM_LV_63279_BAL_51346_P64538"
+        }
+      ]
+    },
+    {
+      "fri_allocation_id": "201418",
+      "predmet_sifra": "63711",
+      "predmet_naziv": "Algoritmi in podatkovne strukture 1 63711",
+      "fri_activity_id": null,
+      "tip": "LV",
+      "dan": "WED",
+      "zacetek": "13:00",
+      "konec": "15:00",
+      "trajanje_ur": 2,
+      "ucilnica": "PR07",
+      "fri_ucilnica_id": "133",
+      "izvajalci": [
+        {
+          "fri_teacher_id": "114",
+          "ime": "Igor Rožanc"
+        }
+      ],
+      "zasedenost": null,
+      "kapaciteta": 18,
+      "skupine": [
+        {
+          "fri_group_id": "67910",
+          "naziv": "2_BVS-RI_LV_63711_BAL_51358_P64543"
+        }
+      ]
+    },
+    {
+      "fri_allocation_id": "201407",
+      "predmet_sifra": "63279",
+      "predmet_naziv": "Algoritmi in podatkovne strukture 1 63279",
+      "fri_activity_id": null,
+      "tip": "LV",
+      "dan": "WED",
+      "zacetek": "15:00",
+      "konec": "17:00",
+      "trajanje_ur": 2,
+      "ucilnica": "PR05",
+      "fri_ucilnica_id": "122",
+      "izvajalci": [
+        {
+          "fri_teacher_id": "581",
+          "ime": "Bojan Žunkovič"
+        }
+      ],
+      "zasedenost": null,
+      "kapaciteta": 30,
+      "skupine": [
+        {
+          "fri_group_id": "68035",
+          "naziv": "2_BUN-RI_LV_63279_BAL_51347_P64537"
+        },
+        {
+          "fri_group_id": "67033",
+          "naziv": "2_BUN-RM_LV_63279_BAL_51347_P64538"
+        }
+      ]
+    }
+  ]
+}
